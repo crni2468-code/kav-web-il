@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://crni2468-code.github.io/kav-web-il/sitemap.xml
+
